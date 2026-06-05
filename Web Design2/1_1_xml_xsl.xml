@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Links to the XSL Stylesheet for rendering in Internet Explorer/Edge -->
+<?xml-stylesheet type="text/xsl" href="1_1_style.xsl"?>
+<school>
+    <student>
+        <name>Aditya</name>
+        <course>BCA</course>
+        <year>2nd Year</year>
+    </student>
+    <student>
+        <name>Tanmay</name>
+        <course>B.Sc Zoology</course>
+        <year>2nd Year</year>
+    </student>
+    <student>
+        <name>Himanshu</name>
+        <course>B.Tech CSE</course>
+        <year>4th Year</year>
+    </student>
+</school>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h2 align="center">Student Registration Form</h2>
+
+    <form action="#" method="post">
+        <table align="center" border="1" cellpadding="10" cellspacing="0" bgcolor="#f9f9f9">
+            
+            <!-- Text Input -->
+            <tr>
+                <td><label for="fname">First Name:</label></td>
+                <td><input type="text" id="fname" name="fname" placeholder="Enter your first name" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="lname">Last Name:</label></td>
+                <td><input type="text" id="lname" name="lname" placeholder="Enter your last name"></td>
+            </tr>
+
+            <!-- Password Input -->
+            <tr>
+                <td><label for="pwd">Password:</label></td>
+                <td><input type="password" id="pwd" name="pwd" required></td>
+            </tr>
+
+            <!-- Radio Buttons -->
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+
+            <!-- Checkboxes -->
+            <tr>
+                <td>Hobbies:</td>
+                <td>
+                    <input type="checkbox" id="coding" name="hobby" value="coding">
+                    <label for="coding">Coding</label>
+                    <input type="checkbox" id="sports" name="hobby" value="sports">
+                    <label for="sports">Sports</label>
+                    <input type="checkbox" id="music" name="hobby" value="music">
+                    <label for="music">Music</label>
+                </td>
+            </tr>
+
+            <!-- Dropdown Select -->
+            <tr>
+                <td><label for="country">Country:</label></td>
+                <td>
+                    <select id="country" name="country">
+                        <option value="">--Select Country--</option>
+                        <option value="india">India</option>
+                        <option value="usa">USA</option>
+                        <option value="uk">UK</option>
+                        <option value="australia">Australia</option>
+                    </select>
+                </td>
+            </tr>
+
+            <!-- Date Input -->
+            <tr>
+                <td><label for="dob">Date of Birth:</label></td>
+                <td><input type="date" id="dob" name="dob"></td>
+            </tr>
+
+            <!-- Text Area -->
+            <tr>
+                <td><label for="address">Address:</label></td>
+                <td><textarea id="address" name="address" rows="4" cols="30" placeholder="Enter your full address"></textarea></td>
+            </tr>
+
+            <!-- Submit and Reset Buttons -->
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Reset Form">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>

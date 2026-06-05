@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Types Demo</title>
+    
+    <!-- 2. Internal CSS (Embedded Style Sheet) -->
+    <!-- Defined within the <style> tag in the head section. -->
+    <style>
+        h1 {
+            color: navy;
+            text-align: center;
+            border-bottom: 2px solid navy;
+        }
+        .internal-class {
+            font-family: Arial, sans-serif;
+            color: darkgreen;
+            background-color: #e0f2f1;
+            padding: 10px;
+            margin: 10px;
+            border: 1px dashed darkgreen;
+        }
+    </style>
+
+    <!-- 3. External CSS (Linked Style Sheet) -->
+    <!-- Usually in a separate .css file. For this single file demo, I am simulating it, 
+         but normally you would use: <link rel="stylesheet" href="style.css"> -->
+</head>
+<body>
+
+    <!-- 1. Inline CSS -->
+    <!-- Defined directly within the HTML element using the style attribute. -->
+    <h1 style="color: purple; text-decoration: underline;">Demonstration of CSS Types</h1>
+    
+    <p>This page demonstrates the three ways to insert CSS.</p>
+
+    <hr>
+
+    <h3>1. Inline CSS</h3>
+    <p style="color: red; font-weight: bold; font-size: 18px;">
+        This paragraph uses Inline CSS. The style is applied directly to this tag.
+    </p>
+
+    <hr>
+
+    <h3>2. Internal CSS</h3>
+    <p class="internal-class">
+        This paragraph uses Internal CSS. The style is defined in the &lt;head&gt; section of this document using a class.
+    </p>
+
+    <hr>
+
+    <h3>3. External CSS</h3>
+    <p>
+        External CSS is usually linked via a separate file (e.g., <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>). 
+        It is the best practice for styling entire websites to keep content and design separate.
+    </p>
+    <p>
+        <em>Since this is a single file submission, External CSS is mentioned conceptually here.</em>
+    </p>
+
+</body>
+</html>

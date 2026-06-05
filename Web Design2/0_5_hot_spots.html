@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Image Map (Hot Spots)</title>
+    <script>
+        function showInfo(component) {
+            var infoBox = document.getElementById("info-display");
+            var text = "";
+
+            if (component === 'laptop') {
+                text = "<strong>Laptop:</strong> A portable personal computer with a screen and keyboard.";
+            } else if (component === 'coffee') {
+                text = "<strong>Coffee:</strong> A brewed drink prepared from roasted coffee beans. Essential for coding!";
+            } else if (component === 'phone') {
+                text = "<strong>Phone:</strong> A mobile device used for communication and apps.";
+            } else {
+                text = "Hover over or click an item to see details.";
+            }
+
+            infoBox.innerHTML = text;
+        }
+
+        function clearInfo() {
+            // Optional: clear info when mouse leaves
+            // document.getElementById("info-display").innerHTML = "Hover over or click an item to see details.";
+        }
+    </script>
+    <style>
+        #info-display {
+            margin-top: 20px;
+            padding: 15px;
+            border: 2px solid #333;
+            background-color: #f0f8ff;
+            width: 400px;
+            font-size: 18px;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Interactive Tech Desk</h1>
+        <p>Click on the items (Laptop, Coffee, Phone) to see information about them below.</p>
+
+        <!-- Placeholder image representing a desk setup -->
+        <img src="https://placehold.co/600x400?text=Laptop(Left)+-+Coffee(Center)+-+Phone(Right)" 
+             alt="Tech Desk" 
+             usemap="#deskmap">
+
+        <map name="deskmap">
+            <!-- Laptop Area (Rect) -->
+            <area shape="rect" coords="20,100,220,350" 
+                  alt="Laptop" 
+                  href="#" 
+                  onclick="showInfo('laptop'); return false;"
+                  title="Click for Laptop Info">
+
+            <!-- Coffee Cup Area (Circle) -->
+            <area shape="circle" coords="300,200,60" 
+                  alt="Coffee" 
+                  href="#" 
+                  onclick="showInfo('coffee'); return false;"
+                  title="Click for Coffee Info">
+
+            <!-- Phone Area (Poly - rough rectangle shape) -->
+            <area shape="poly" coords="450,150, 550,150, 550,350, 450,350" 
+                  alt="Phone" 
+                  href="#" 
+                  onclick="showInfo('phone'); return false;"
+                  title="Click for Phone Info">
+        </map>
+
+        <div id="info-display">
+            Click an item on the image above...
+        </div>
+    </div>
+
+</body>
+</html>

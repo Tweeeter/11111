@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Record Form Validation</title>
+    <script>
+        function validateForm() {
+            // Get form values
+            var name = document.forms["recordForm"]["studentName"].value;
+            var rollNo = document.forms["recordForm"]["rollNo"].value;
+            var email = document.forms["recordForm"]["email"].value;
+            
+            // Name validation
+            if (name == "") {
+                alert("Student Name must be filled out!");
+                return false;
+            }
+            
+            // Roll number validation (must be a number)
+            if (rollNo == "" || isNaN(rollNo)) {
+                alert("Please enter a valid numeric Roll Number!");
+                return false;
+            }
+            
+            // Email validation (Basic regex)
+            var emailPattern = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,6}$/;
+            if (email == "") {
+                alert("Email must be filled out!");
+                return false;
+            } else if (!emailPattern.test(email)) {
+                alert("Please enter a valid Email Address!");
+                return false;
+            }
+            
+            alert("Validation Successful! Record Submitted.");
+            return true;
+        }
+    </script>
+</head>
+<body>
+
+    <h2 align="center">Student Record Entry</h2>
+    <p align="center">Please fill out the details. JavaScript will validate the empty fields and email format.</p>
+
+    <form name="recordForm" action="#" onsubmit="return validateForm()" method="post">
+        <table align="center" border="1" cellpadding="10" cellspacing="0" bgcolor="#f9f9f9">
+            
+            <!-- Student Name -->
+            <tr>
+                <td><strong>Student Name:</strong></td>
+                <td><input type="text" name="studentName" placeholder="Enter Full Name"></td>
+            </tr>
+
+            <!-- Roll Number -->
+            <tr>
+                <td><strong>Roll Number:</strong></td>
+                <td><input type="text" name="rollNo" placeholder="e.g. 101"></td>
+            </tr>
+
+            <!-- Email -->
+            <tr>
+                <td><strong>Email Address:</strong></td>
+                <td><input type="text" name="email" placeholder="student@example.com"></td>
+            </tr>
+
+            <!-- Course Selection -->
+            <tr>
+                <td><strong>Course:</strong></td>
+                <td>
+                    <select name="course">
+                        <option value="btech">B.Tech (CSE)</option>
+                        <option value="bca">BCA</option>
+                        <option value="bsc">B.Sc (IT)</option>
+                    </select>
+                </td>
+            </tr>
+
+            <!-- Action Buttons -->
+            <tr>
+                <td colspan="2" align="center" bgcolor="#e6e6e6">
+                    <input type="submit" value="Submit Record">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>
